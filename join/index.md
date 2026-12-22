@@ -25,7 +25,7 @@ If you are interested in submitting an application with our lab, please email [c
 - Identify one recent research paper that you particularly liked and explain why (excluding papers from our lab).
 - Which areas of research in our lab particularly interest you?
 
-Please limit your answers to approximately 100 words per question. Please include as an attachment a CV of no more than two pages. This CV should clearly highlight your most recent degree and expected or awarded grade. 
+Please limit your answers to no more than 200 words per question. Please include as an attachment a CV of no more than two pages. This CV should clearly highlight your most recent degree and expected or awarded grade. 
 
 This is an expression of interest in obtaining supervisory support. Formal scholarship applications will be submitted separately through UCD by the deadline of February 3rd.
 
