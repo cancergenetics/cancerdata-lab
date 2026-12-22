@@ -4,8 +4,7 @@
 
 # ---- 2026 ----
 - id: doi:10.1093/nargab/lqaf214   # mir-2026-nfcore-crisprseq (NAR Genom Bioinform)
-- id: doi:10.64898/2026.01.19.700065   # kebabci-2026-predicted (bioRxiv)
-  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
+- id: doi:10.1186/s13073-026-01759-y   # daldal-2026-systematic (Genome Medicine; was bioRxiv 10.64898/2026.01.19.700065)
   buttons:
     - type: data
       text: Data

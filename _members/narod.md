@@ -5,6 +5,10 @@ role: phd
 affiliation: University College Dublin
 aliases:
   - N. Kebabci
+  - Narod Daldal
+  - N. Daldal
+  - Narod Kebabci Daldal
+  - N. Kebabci Daldal
 links:
   email: narod.kebabci@ucdconnect.ie
   google-scholar: 1Coz5z8AAAAJ
