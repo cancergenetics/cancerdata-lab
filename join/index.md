@@ -13,14 +13,21 @@ We are a supportive and collaborative interdisciplinary research group based in 
 
 ## Fellowship support
 
-We are always interested in supporting applications for fellowships from applicants with an interest in our research. If you would like to join the lab, please email [Colm](mailto:colm.ryan@ucd.ie) with details of your research interests.
+We are always interested in supporting applications for fellowships from applicants with an interest in our research.
 
-### UCD Empower Programme
+### PhD opportunity – UCD Empower Postgraduate Scholarship 2027
 
-The [UCD Empower Programme](https://www.ucd.ie/research/empower/), supported by Taighde Éireann – Research Ireland, funds both PhD scholarships and postdoctoral fellowships across all disciplines. It replaces the former Government of Ireland Postgraduate Scholarship and Postdoctoral Fellowship schemes. Applicants apply **together with a UCD supervisor**, so if you are interested please get in touch with [Colm](mailto:colm.ryan@ucd.ie) well ahead of the deadline.
+We are currently interested in supporting an outstanding candidate in applying for the [UCD Empower Postgraduate Scholarship](https://www.ucd.ie/research/empower/phdscholarships/). 
 
-- [**UCD Empower Postgraduate Scholarship**](https://www.ucd.ie/research/empower/phdscholarships/) (PhD) — a €25,000 annual stipend, a fee contribution of up to €5,750 per year, and €4,500 per year towards research costs, for three or four years. The 2027 call closes at 1pm on 3 February 2027, with awards starting in September 2027.
-- **UCD Empower Postdoctoral Fellowship** — supports postdoctoral researchers across all disciplines; further details to be announced.
+If you are interested in submitting an application with our lab, please email [colm.ryan@ucd.ie](mailto:colm.ryan@ucd.ie) by 8 January 2027 with the subject line **Empower PhD 2027** and include answers to the below questions:
+
+- What was your favourite undergraduate module and why?
+- Identify one recent research paper that you particularly liked and explain why (excluding papers from our lab).
+- Which areas of research in our lab particularly interest you?
+
+Please limit your answers to approximately 100 words per question. Please include as an attachment a CV of no more than two pages. This CV should clearly highlight your most recent degree and expected or awarded grade. 
+
+This is an expression of interest in obtaining supervisory support. Formal scholarship applications will be submitted separately through UCD by the deadline of February 3rd.
 
 ### Other schemes
 

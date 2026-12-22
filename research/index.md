@@ -26,14 +26,14 @@ Synthetic lethal interactions are identified when two genes can be perturbed ind
 
 {% capture text %}
 
-Tumour cells tolerate enormous numbers of genetic perturbations, including loss-of-function mutations and homozygous deletions of entire protein-coding genes, yet continue to function and thrive. This ability to tolerate genetic perturbation is called genetic robustness. In model organisms, paralogs (duplicate genes) are crucial to genetic robustness: because they derive from the same ancestral gene, paralogs often share sequence and functional similarity and can compensate for each other's loss, allowing one member of a pair to be mutated or deleted with little fitness consequence. We study how these compensatory relationships shape tumour genome evolution, how they impact the vulnerabilities of cancer cell lines, and how they facilitate the rewiring of molecular interaction networks in cancer. There is a direct connection to our synthetic lethality work — compensation between paralogs is often revealed by synthetic lethal interactions.
+Human cells can tolerate a remarkable range of genetic perturbations — including loss-of-function mutations and even homozygous deletions of entire protein-coding genes — often with little apparent consequence. This capacity to buffer genetic perturbation is called genetic robustness. In model organisms, paralogs (duplicate genes) are crucial to genetic robustness: because they derive from the same ancestral gene, paralogs often share sequence and functional similarity and can compensate for each other's loss, allowing one member of a pair to be mutated or deleted with little fitness consequence. We study how these compensatory relationships shape genetic robustness across human biology — from the mutations that tumours tolerate and the vulnerabilities they expose in cancer cells, to the way paralogs buffer inherited mutations and influence the severity of genetic disease. There is a direct connection to our synthetic lethality work — compensation between paralogs is often revealed by synthetic lethal interactions.
 
 {% endcapture %}
 
 {%
   include feature.html
   image="images/research/Paralogs.png"
-  title="Paralogs and the genetic robustness of tumours"
+  title="Paralogs and genetic robustness"
   flip=true
   text=text
 %}
