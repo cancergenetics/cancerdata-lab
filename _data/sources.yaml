@@ -3,12 +3,24 @@
 # To add a paper: add a line `- id: doi:<DOI>` (newest at top). That's it.
 
 # ---- 2026 ----
-- id: doi:10.1093/nargab/lqaf214   # mir-2026-nfcore-crisprseq (NAR Genom Bioinform)
+- id: doi:10.1038/s44318-026-00930-w   # rainey-2026-cdc7 (EMBO Journal; was bioRxiv 10.64898/2025.12.09.692982)
+- id: doi:10.64898/2026.10.12.757986   # yazar-2026-resistance (bioRxiv)
+  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
+- id: doi:10.1038/s41467-026-77417-z   # pum3-2026 (Nature Communications)
 - id: doi:10.1186/s13073-026-01759-y   # daldal-2026-systematic (Genome Medicine; was bioRxiv 10.64898/2026.01.19.700065)
   buttons:
     - type: data
       text: Data
       link: https://doi.org/10.6084/m9.figshare.31058182
+- id: doi:10.64898/2026.08.20.746015   # guiderefine-2026 (bioRxiv)
+  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
+- id: doi:10.1038/s41588-026-02658-z   # precise-2026 (Nature Genetics)
+- id: doi:10.64898/2026.06.10.730876   # lncrna-drivers-2026 (bioRxiv)
+  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
+- id: doi:10.1002/1873-3468.70306   # eurodepmap-symposium-2026 (FEBS Letters, editorial)
+- id: doi:10.64898/2026.01.30.702851   # orthogather-2026 (bioRxiv)
+  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
+- id: doi:10.1093/nargab/lqaf214   # mir-2026-nfcore-crisprseq (NAR Genom Bioinform)
 # ---- 2025 ----
 - id: doi:10.1093/nargab/lqaf129   # ajmal-2025-benchmarking (published; was bioRxiv preprint)
   buttons:
@@ -37,8 +49,6 @@
 - id: doi:10.1182/bloodadvances.2024015408   # lefeivre-2025-reduced (Blood Advances)
 - id: doi:10.1002/pmic.70045   # mckeever-2025-response (Proteomics)
 - id: doi:10.1101/2025.08.28.672871   # tudose-2025-diverse (bioRxiv)
-  publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
-- id: doi:10.64898/2025.12.09.692982   # rainey-2025-cdc7 (bioRxiv)
   publisher: bioRxiv   # openRxiv rebrand -> keep bioRxiv label
 # ---- 2023 ----
 - id: doi:10.15252/msb.202311987   # de-2022-paralog
