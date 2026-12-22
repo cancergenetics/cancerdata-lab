@@ -1,5 +1,209 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1038/s44318-026-00930-w
+  title: CDC7 and CDK8 kinases cooperate to support DNA replication origin firing
+    in human cells
+  authors:
+  - Michael D Rainey
+  - Stefanus Bernard
+  - Aikaterini Pravi
+  - Liadhan Farrell
+  - "Yeray Hern\xE1ndez-Reyes"
+  - Aline M Morrison
+  - Dominik Boos
+  - Colm J Ryan
+  - Corrado Santocanale
+  publisher: The EMBO Journal
+  date: '2026-11-02'
+  link: https://doi.org/hczq2b
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.10.12.757986
+  title: Predicting resistance to synthetic lethal therapies in cancer
+  authors:
+  - Metin Yazar
+  - Christopher J. Lord
+  - Colm J. Ryan
+  publisher: bioRxiv
+  date: '2026-10-14'
+  link: https://doi.org/hczq2c
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41467-026-77417-z
+  title: PUM3 is an essential suppressor of replication stress in homologous recombination
+    deficient breast cancer
+  authors:
+  - Valeria Amodeo
+  - Daniel Weekes
+  - Nicolae Balan
+  - Rebeca Uceda Castro
+  - "Nadja D\u2019Uonno"
+  - Asha Konde
+  - Elodie Noel
+  - Luisa Robbez-Masson
+  - Jennifer Trendell
+  - Maya Shlomi
+  - Callum Walker
+  - Anjan Venkatesh
+  - Colm J. Ryan
+  - Sarah C. Moser
+  - Jos Jonkers
+  - Laurence H. Pearl
+  - Antony W. Oliver
+  - Dragomir B. Krastev
+  - Syed Haider
+  - Anita Grigoriadis
+  - Stephen J. Pettitt
+  - Christopher J. Lord
+  - Andrew N. J. Tutt
+  publisher: Nature Communications
+  date: '2026-09-21'
+  link: https://doi.org/hczq2d
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1186/s13073-026-01759-y
+  title: Systematic prioritisation of context-specific paralog pair vulnerabilities
+    in cancer
+  authors:
+  - Narod Daldal
+  - Hamda B. Ajmal
+  - David J. Adams
+  - Colm J. Ryan
+  publisher: Genome Medicine
+  date: '2026-09-12'
+  link: https://doi.org/hczqk2
+  buttons:
+  - type: data
+    text: Data
+    link: https://doi.org/10.6084/m9.figshare.31058182
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.08.20.746015
+  title: A survey of multi-targeting and off-targeting sgRNAs across five genome-wide
+    CRISPR-Cas9 knockout sgRNA libraries with GuideRefine
+  authors:
+  - Stefanus Bernard
+  - Michael D. Rainey
+  - Corrado Santocanale
+  - Colm J. Ryan
+  publisher: bioRxiv
+  date: '2026-08-20'
+  link: https://doi.org/hczq2f
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41588-026-02658-z
+  title: The PRECISE European initiative for cancer-vulnerability mapping and prediction
+  authors:
+  - Francesco Iorio
+  - Mathew J. Garnett
+  - Pedro Beltrao
+  - Maximilian Billmann
+  - Larissa Bless
+  - Christoph Bock
+  - Michael Boutros
+  - Alejandra Bruna
+  - Piero Carninci
+  - Giovanni Ciriello
+  - "Isidro Cort\xE9s-Ciriano"
+  - "Giuseppina D\u2019Alessandro"
+  - Roberta Esposito
+  - Stefania Faletti
+  - "Emanuel Gon\xE7alves"
+  - Syed Haider
+  - Nereo Kalebic
+  - Manuel Kaulich
+  - Giuseppe Leuzzi
+  - Nuria Lopez-Bigas
+  - Christopher J. Lord
+  - Evangelia Petsalaki
+  - Stephen Pettitt
+  - Ludovica Proietti
+  - Roland Rad
+  - Nevenka Radic
+  - Colm J. Ryan
+  - Jonathan L. Schmid-Burgk
+  - Sumana Sharma
+  - Andrea Sottoriva
+  - Christopher Tape
+  - Livio Trusolino
+  - Jolanda van Leeuwen
+  - David Walter
+  - Lodewyk Wessels
+  publisher: Nature Genetics
+  date: '2026-07-10'
+  link: https://doi.org/hczq2g
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.06.10.730876
+  title: Pan-cancer discovery of driver mutations in long noncoding RNAs reveals widespread
+    functional rewiring of RNA regulatory elements
+  authors:
+  - Sunandini Ramnarayanan
+  - Roofiya Koya
+  - Marta Soszynska-Jozwiak
+  - Marta Szabat
+  - Jack Roban
+  - Sarang Bhutada
+  - Bhavya Dhaka
+  - Tilman Schaefer
+  - Ai Ming Tham
+  - Hugo A. Guillen Ramirez
+  - Francesca Alessandroni
+  - Michela Coan
+  - Artem Baranovskii
+  - Lambert Moyon
+  - Annalisa Marsico
+  - Colm Ryan
+  - Richard S Houlston
+  - Ryszard Kierzek
+  - Elzbieta Kierzek
+  - Rory Johnson
+  publisher: bioRxiv
+  date: '2026-06-12'
+  link: https://doi.org/hczq2h
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1002/1873-3468.70306
+  title: "Genetic interactions, synthetic lethality and complexity in cancer vulnerability\
+    \ mapping\u2014Insights and perspectives from the 2nd\n                    <scp>EuroDepMap</scp>\n\
+    \                    symposium"
+  authors:
+  - Ludovica Proietti
+  - Pedro Beltrao
+  - Alejandra Bruna
+  - "Isidro Cort\xE9s\u2010Ciriano"
+  - Mathew J. Garnett
+  - "Emanuel Gon\xE7alves"
+  - "Carmen Herranz\u2010Ors"
+  - Manuel Kaulich
+  - Christopher J. Lord
+  - Evangelia Petsalaki
+  - Roland Rad
+  - Colm J. Ryan
+  - Aurora Savino
+  - Debora Sesia
+  - Lodewyk Wessels
+  - Francesco Iorio
+  publisher: FEBS Letters
+  date: '2026-02-22'
+  link: https://doi.org/hczq2j
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.01.30.702851
+  title: 'OrthoGather: a local platform for orthology-based proteome comparisons and
+    Gene Ontology enrichment'
+  authors:
+  - "Carlos Vivas-Rodr\xEDguez"
+  - David Gomez Matallanas
+  - Colm J. Ryan
+  - "Siobh\xE1n McClean"
+  - Olivier Dennler
+  - Joanna Drabinska
+  publisher: bioRxiv
+  date: '2026-02-02'
+  link: https://doi.org/hczq2k
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1093/nargab/lqaf214
   title: 'nf-core/crisprseq: a versatile pipeline for comprehensive analysis of CRISPR
     gene editing and screening assays'
@@ -18,23 +222,6 @@
   publisher: NAR Genomics and Bioinformatics
   date: '2026-01-06'
   link: https://doi.org/hb98x5
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1186/s13073-026-01759-y
-  title: Systematic prioritisation of context-specific paralog pair vulnerabilities
-    in cancer
-  authors:
-  - Narod Daldal
-  - Hamda B. Ajmal
-  - David J. Adams
-  - Colm J. Ryan
-  publisher: Genome Medicine
-  date: '2026-09-12'
-  link: https://doi.org/hczqk2
-  buttons:
-  - type: data
-    text: Data
-    link: https://doi.org/10.6084/m9.figshare.31058182
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1093/nargab/lqaf129
@@ -238,22 +425,6 @@
   publisher: bioRxiv
   date: '2025-08-30'
   link: https://doi.org/hb98zd
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.64898/2025.12.09.692982
-  title: CDC7 and CDK8 kinases cooperate to support DNA replication origin firing
-    in human cells
-  authors:
-  - Michael D. Rainey
-  - Stefanus Bernard
-  - Aikaterini Pravi
-  - Liadhan Farrell
-  - Dominik Boos
-  - Colm J. Ryan
-  - Corrado Santocanale
-  publisher: bioRxiv
-  date: '2025-12-09'
-  link: https://doi.org/hb98zf
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.15252/msb.202311987
