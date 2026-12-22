@@ -73,6 +73,8 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - SETUP.md
+  - tools
 
 # configure jekyll spaceship
 jekyll-spaceship:
